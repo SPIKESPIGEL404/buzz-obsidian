@@ -1,4 +1,4 @@
-# Team Vault
+# buzz-obsidian: Team Vault
 
 A [Buzz](https://github.com/block/buzz) plugin that turns your team's Obsidian vault into shared context for people and the local agents in a Buzz community.
 
@@ -19,8 +19,8 @@ The plugin only reads the vault. It changes git only when you accept or reject a
 ## Install
 
 ```bash
-git clone https://github.com/SPIKESPIGEL404/buzz-team-vault.git
-cd buzz-team-vault
+git clone https://github.com/SPIKESPIGEL404/buzz-obsidian.git
+cd buzz-obsidian
 node build.mjs
 ```
 
