@@ -1,0 +1,11 @@
+{
+  "name": "buzz-team-vault",
+  "version": "0.1.0",
+  "description": "Buzz plugin: use your team's Obsidian vault as shared context for people and local agents.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "repository": { "type": "git", "url": "https://github.com/SPIKESPIGEL404/buzz-team-vault.git" },
+  "engines": { "node": ">=18" },
+  "scripts": { "build": "node build.mjs", "test": "node build.mjs && node --test test/*.test.js" }
+}

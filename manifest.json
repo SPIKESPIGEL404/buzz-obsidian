@@ -1,0 +1,28 @@
+{
+  "id": "local.team-vault",
+  "name": "Team Vault",
+  "apiVersion": 1,
+  "minBuzzVersion": "1.0.14",
+  "description": "Use the team's Obsidian vault as shared, searchable context for people and local agents.",
+  "discovery": {
+    "category": "productivity",
+    "tags": [
+      "Obsidian",
+      "Knowledge base",
+      "Agents"
+    ]
+  },
+  "host": {
+    "files": true,
+    "processes": [
+      {
+        "id": "git",
+        "program": "git"
+      }
+    ],
+    "agentHooks": [
+      "buzz.claude-code/claude-code",
+      "buzz.codex/codex"
+    ]
+  }
+}
